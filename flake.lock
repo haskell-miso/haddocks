@@ -64,11 +64,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795553964,
-        "narHash": "sha256-qnPjhfYDJmVwiDZZhiyM+n/6+3i8/TlE/dY4ThS5jV4=",
+        "lastModified": 1796070140,
+        "narHash": "sha256-omY7qM6IQlf6FayeguO802p37HrOcZR/cKDnrOP4EcA=",
         "owner": "dmjio",
         "repo": "miso",
-        "rev": "6031f5cd466f7ac029a2cbc7d3f3f62705a6fb9c",
+        "rev": "b22c3fd286d564403359c634439b9cbe2e948070",
         "type": "github"
       },
       "original": {
@@ -111,11 +111,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1795371335,
-        "narHash": "sha256-3Xq+XlDu5l+UJ0cc+Jigs84+tz7Qu92NgXVHgJwC52M=",
-        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "lastModified": 1796020869,
+        "narHash": "sha256-cz+smfRvoExHTYYbJfw+1pm6BcXZlK5redY2ukHI77g=",
+        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1126808.619c39f6eac5/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133038.7687e73ff439/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
